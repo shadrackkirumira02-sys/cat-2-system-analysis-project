@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <style>
+        body{
+            background-image: url("image/tim.png");
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+    </style>
+    <div class="container">
+    <div class="form-box">
+        <h2 id="title">Sign up</h2>
+
+        <form action="student registration.html" method="POST">
+            <input type="email" placeholder="email">
+            <input type="password" placeholder="password">
+            <button type="button" id="submitBtn">Create Account</button>
+        </form>
+
+        <div class="toggle" onclick="toggleForm()">
+            I have an account? Log in  </div>
+    </div>
+</div>
+<script>
+let isLogin = false;
+
+function toggleForm() {
+    const title = document.getElementById("title");
+    const button = document.getElementById("submitBtn");
+    const toggleText = document.querySelector(".toggle");
+
+    if (isLogin) {
+        title.innerText = "Sign UP";
+        button.innerText = "Create Account";
+        toggleText.innerText = "Already have an account? Login";
+    } else {
+        title.innerText = "Login";
+        button.innerText = "Login";
+        toggleText.innerText = "Don't have an account? Sign Up";
+    }
+
+    isLogin = !isLogin;
+}
+</script>
+</body>
+</html>

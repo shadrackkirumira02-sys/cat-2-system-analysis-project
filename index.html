@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIVERSITY STUDENT RECORDS MANAGEMENT SYSTEM</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="nav" id="nav">
+        <a href="index.html" style="color: black;">Home</a>
+        <a href="about.html" style="color: black;">About</a>
+        <div class="dropdown">
+            <button class="dropbtn" onclick="toggleMenu()"style="color:black;">Menu ▼</button>
+            <div class="dropdown-content" id="dropdownMenu">
+                <a href="Result .html">Result management</a>
+                <a href="Payment.html">Tuition fee tracking</a>
+                <a href="Report.html">Report generation</a>
+                <a href="course enrollment.html">course enrollment and profile management</a>
+                <a href="student registration.html">student registration and profile management</a>
+            </div>
+        </div>
+    </div>
+    <script>
+function toggleMenu() {
+    document.getElementById("dropdownMenu").classList.toggle("show");
+}
+
+/* Optional: close when clicking outside */
+window.onclick = function(e) {
+    if (!e.target.matches('.dropbtn')) {
+        let menu = document.getElementById("dropdownMenu");
+        if (menu.classList.contains('show')) {
+            menu.classList.remove('show');
+        }
+    }
+}
+</script>
+</body>
+</html>
